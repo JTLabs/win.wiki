@@ -1,0 +1,15 @@
+Basic features :
+- Personal Account for each user.
+      - maintaining activity log per account.
+- Bucket wise participants.
+- Statistics.
+      - Personal statistics.
+      - Leaderboard
+      - Bucket wise participants.
+      - Average winning probability per bucket.
+
+1. Personal Account for each user: This will help the user to maintain the same account across devices and will help to track the user activity for account. This feature will require log-in/sign-up implementation.
+
+2. Personal statistics: This will help the user to see his/her past performance. (pie charts, bar graphs -> USP 👍 ) 
+
+3. Statistics: Maintaining all the statistics of the game is required as this will help in getting all the aforementioned information. Users will be able to see the distribution of money among participants and fair play of the application. 
